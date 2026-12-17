@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run CyberGuard SOC",
+            "request": "launch",
+            "mainClass": "com.cyberguard.Main",
+            "cwd": "${workspaceFolder}",
+            "args": "8080"
+        }
+    ]
+}

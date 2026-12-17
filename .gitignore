@@ -1,0 +1,15 @@
+# Compiled class output
+out/
+*.class
+
+# Runtime persistence files generated during local runs
+data/
+*.dat
+*.tmp
+
+# Optional local MySQL credentials or logs
+*.log
+
+# OS and IDE temporary files
+.DS_Store
+Thumbs.db
